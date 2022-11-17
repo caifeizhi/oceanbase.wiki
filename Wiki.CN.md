@@ -1,0 +1,1 @@
+Wiki[Simplified Chinese)：中文百科
